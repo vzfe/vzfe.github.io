@@ -1,1 +1,70 @@
-<h1>vzurita test page</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virgilio Zurita</title>
+<meta name="description" content="Virgilio Zurita, Assistant Professor of Finance at Southern Illinois University. Research in asset pricing.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/lmsans10-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script src="js/analytics.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <div class="top">
+    <div>
+      <h1 class="name">Virgilio Zurita</h1>
+      <p class="role">Assistant Professor of Finance</p>
+    </div>
+    <nav aria-label="Main">
+      <a href="./" aria-current="page">Home</a>
+      <a href="research.html">Research</a>
+      <a href="vita.html">Vita</a>
+      <a href="teaching.html">Teaching</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="home" aria-label="Home">
+    <div class="side">
+      <img class="photo" src="img/photo-color.jpg" width="720" height="900" alt="Portrait of Virgilio Zurita">
+      <address class="contact">
+        <b>Southern Illinois University</b>
+        <span>College of Business and Analytics</span>
+        <span>1025 Lincoln Dr</span>
+        <span>Carbondale, IL 62901</span>
+        <span class="nw">+1 (618) 453-3328</span>
+        <span><a href="mailto:virgilio.zurita@siu.edu">virgilio.zurita@siu.edu</a></span>
+      </address>
+    </div>
+    <div class="steel" aria-hidden="true"></div>
+    <div>
+      <p class="intro">I am a financial economist working in the field of asset pricing. My research is currently focused on the transmission of information across asset classes.</p>
+      <p class="lab">Selected exhibits from working papers</p>
+      <div class="plate" id="ex" role="region" aria-roledescription="carousel" aria-label="Exhibits from working papers" tabindex="0">
+        <div class="track" id="track"></div>
+      </div>
+      <div class="bar">
+        <p class="cap" id="cap" aria-live="polite"></p>
+        <div>
+          <div class="ctl">
+            <button type="button" id="prevb" aria-label="Previous exhibit">&lsaquo;</button>
+            <span class="count" id="count"></span>
+            <button type="button" id="nextb" aria-label="Next exhibit">&rsaquo;</button>
+          </div>
+          <div class="dots" id="dots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Virgilio Zurita &middot; Southern Illinois University</span>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
